@@ -14,7 +14,7 @@ jobs:
       postgres:
         image: postgres:16-alpine
         env:
-          POSTGRES_USER: econ_admin
+          POSTGRES_USER: economic_admin
           POSTGRES_PASSWORD: econ_pass
           POSTGRES_DB: sa_macro_dw
         ports:
@@ -27,10 +27,10 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.11"
 
@@ -41,18 +41,18 @@ jobs:
 
       - name: Run ELT Pipeline
         env:
-          POSTGRES_USER: econ_admin
+          POSTGRES_USER: economic_admin
           POSTGRES_PASSWORD: econ_pass
           POSTGRES_DB: sa_macro_dw
-          POSTGRES_HOST: localhost
+          POSTGRES_HOST: 127.0.0.1
           POSTGRES_PORT: 5432
         run: python src/pipeline.py
 
       - name: Run Data Quality Tests
         env:
-          POSTGRES_USER: econ_admin
+          POSTGRES_USER: economic_admin
           POSTGRES_PASSWORD: econ_pass
           POSTGRES_DB: sa_macro_dw
-          POSTGRES_HOST: localhost
+          POSTGRES_HOST: 127.0.0.1
           POSTGRES_PORT: 5432
         run: PYTHONPATH=. pytest
