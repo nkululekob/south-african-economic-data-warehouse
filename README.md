@@ -37,7 +37,7 @@ obs_year	gdp_growth_pct	inflation_cpi_pct	unemployment_pct	real_growth_vs_inflat
 
 
 
-3. Tech Stack & Engineering Highlights
+## 3. Tech Stack & Engineering Highlights
    
 • Language & Ingestion: Python (requests, pandas, pathlib, logging, python-dotenv)
 
