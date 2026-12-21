@@ -25,19 +25,20 @@ flowchart LR
 
 obs_year	gdp_growth_pct	inflation_cpi_pct	unemployment_pct	real_growth_vs_inflation_spread
 
-2025  0.946	3.206	32.391	-2.259
+  2025          0.946           	3.206	           32.391	              -2.259
 
-2024  0.459	4.361	32.279	-3.902
+  2024          0.459	            4.361	           32.279	               -3.902
 
-2023  0.604	6.075	32.098	-5.471
+  2023          0.604	            6.075	           32.098	               -5.471
 
-2022  2.195	7.040	33.268	-4.845
+  2022          2.195	            7.040	           33.268	               -4.845
 
-2021  4.533	4.619	34.007	-0.086
+  2021          4.533	            4.619	           34.007	               -0.086
+
 
 
 3. Tech Stack & Engineering Highlights
-
+   
 • Language & Ingestion: Python (requests, pandas, pathlib, logging, python-dotenv)
 
 • Warehouse & Containerization: PostgreSQL 16 via Docker Compose
